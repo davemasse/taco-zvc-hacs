@@ -1,0 +1,77 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select your Taco ZVC controller",
+        "data": {
+          "address": "Device"
+        }
+      },
+      "confirm": {
+        "title": "Confirm Taco ZVC controller",
+        "description": "Connect to {name} ({address}) and read its device info?"
+      },
+      "zone_names": {
+        "title": "Name your zones",
+        "description": "Leave a field blank to use the name stored on the device.",
+        "data": {
+          "zone_0_name": "Zone 1 name",
+          "zone_1_name": "Zone 2 name",
+          "zone_2_name": "Zone 3 name",
+          "zone_3_name": "Zone 4 name",
+          "zone_4_name": "Zone 5 name",
+          "zone_5_name": "Zone 6 name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the device. Make sure it is powered on and in range.",
+      "invalid_response": "The device returned unexpected data."
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "no_devices_found": "No unconfigured Taco ZVC controllers were found nearby."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Rename zones",
+        "description": "Leave a field blank to use the name stored on the device.",
+        "data": {
+          "zone_0_name": "Zone 1 name",
+          "zone_1_name": "Zone 2 name",
+          "zone_2_name": "Zone 3 name",
+          "zone_3_name": "Zone 4 name",
+          "zone_4_name": "Zone 5 name",
+          "zone_5_name": "Zone 6 name"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "heat_call": {
+        "name": "Heat call"
+      },
+      "dip_expansion": {
+        "name": "DIP 1 expansion mode"
+      },
+      "dip_zone_1_priority": {
+        "name": "DIP 2 zone 1 priority"
+      },
+      "dip_primary_pump_aux2": {
+        "name": "DIP 3 primary pump / AUX 2"
+      },
+      "dip_post_purge": {
+        "name": "DIP 4 post purge"
+      },
+      "dip_pump_exercise": {
+        "name": "DIP 5 pump exercise"
+      },
+      "dip_time_delay_2w": {
+        "name": "DIP 6 time delay 2-wire zone valves"
+      }
+    }
+  }
+}

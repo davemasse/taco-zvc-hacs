@@ -1,0 +1,15 @@
+{
+  "domain": "taco_zvc_monitor",
+  "name": "Taco ZVC Monitor",
+  "codeowners": ["@davemasse"],
+  "config_flow": true,
+  "documentation": "https://github.com/davemasse/taco-zvc-hacs",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/davemasse/taco-zvc-hacs/issues",
+  "requirements": ["bleak-retry-connector>=3.4.0"],
+  "bluetooth": [
+    { "service_uuid": "1b423141-e0eb-4d9e-a86b-dcabcc3565b9", "connectable": true },
+    { "service_uuid": "38f63141-02b6-403c-810c-7e1253f474eb", "connectable": true }
+  ],
+  "version": "0.2.0"
+}
